@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+     />
+      <meta name="description" content=""/>
+      <link rel="stylesheet" href="style.css">
+    <title>My portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  
+    
+</head>
+<body>
+    
+    <!---------- header ---------->
+    
+    <header class="header">
+        <a href="#"><img src="logo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+         <i class='bx bx-window-close'onclick="closeMenu()"></i>
+       <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="about.html">About</a></li>
+ <li><a href="services.html">Services</a></li>  
+ <li><a href="portfolio.html">Portfolio</a></li>
+  <li><a href="contact.html">Contact</a></li>
+         </ul>
+        </div>
+        
+       <i class='bx bx-menu' onclick="openMenu()"></i>
+   </header>
+   
+     <!----------sub-header section---------->
+     <section class="sub-header" id="sub-header">
+         <h1>My <span>Services</span></h1>
+     </section>
+    
+
+<!---------- Services section ---------->
+    
+    <section class="services" id="services">
+        <div class="text-title">
+            <h2>What I <span>Do?</span></h2>
+        </div>
+        
+        <div class="services-content">
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-code-alt icon"></i>     
+                </div>
+           <h3>Frontend Development</h3>
+            <p>I offer modern, high-performance frontend development for the web. I am also an expert in HTML, CSS, and JavaScript for robust UI.</p>
+         <a href="#" class="btn">Start a Project</a>
+            </div>
+            
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-pen"></i>     
+                </div>
+           <h3>Graphic Designing</h3>
+            <p>
+    Creating eye-catching logos, banners, and visual content for web and social media.
+  </p>
+
+         <a href="#" class="btn">Start a Project</a>
+            </div>
+            
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-devices"></i>     
+                </div>
+           <h3>Responsive Designing</h3>
+             <p>Ensuring seamless experience across all screen sizes.</p>
+    <a href="#" class="btn">Start a Project</a>
+            </div>
+         </div>
+        </section>
+        
+     
+     <section class="others">
+         <div class="sub-text-title">
+            <h2>Other <span>Services!</span></h2> 
+         </div>
+         
+         <div class="others-image">
+             <img src="ser.jpeg" alt="">
+             
+             <span class="circle-spin"></span>
+         </div>
+         
+         <div class="others-text">
+             <h3> Web Development <span>Training</span></h3>
+             <p>
+ I help unlock individual creative potential and think critically about design and user interaction. I emphasize the importance of clean code, accessible interfaces, and puposeful design choices..
+               </p>
+         </div>
+         
+         <div>
+             <a href="" class="btn">Apply Now</a>
+         </div>
+     </section>
+     
+        
+     
+      <!----------- Footer ----------->
+      
+      <footer class="footer">
+        <div class="attribution">
+<p>Design With<i class='bx bx-heart'></i> Love By Hameenah</p>
+            
+        </div>
+        <div class="move-up">
+         <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>   
+        </div>  
+      </footer>
+      
+      <!-- J5 for toggle menu -->
+      <script>
+          var navMenu = document.getElementById("navMenu");
+          
+          function openMenu(){
+              navMenu.style.right = "0";
+          }
+          
+            function closeMenu(){
+              navMenu.style.right = "-200px";
+          }
+      </script>
+</body>
+</html>
+
+
+   

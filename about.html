@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+     />
+      <meta name="description" content=""/>
+      <link rel="stylesheet" href="style.css">
+    <title>My portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  
+    
+</head>
+<body>
+    
+    <!---------- header ---------->
+    
+    <header class="header">
+        <a href="#"><img src="logo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+         <i class='bx bx-window-close'onclick="closeMenu()"></i>
+       <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="about.html">About</a></li>
+ <li><a href="services.html">Services</a></li>  
+ <li><a href="portfolio.html">Portfolio</a></li>
+  <li><a href="contact.html">Contact</a></li>
+         </ul>
+        </div>
+        
+       <i class='bx bx-menu' onclick="openMenu()"></i>
+   </header>
+   
+     <!----------sub-header section---------->
+     <section class="sub-header" id="sub-header">
+         <h1>About <span>Me</span></h1>
+     </section>
+    
+
+<!---------- about section ---------->
+     
+     <section class="about" id="about">
+           <div class="about-img">
+               <img src="abt.png" alt="about logo">
+           </div>
+           
+           
+           <div class="about-text">
+               
+               <h4><span>I'm a </span>Design Technologist</h4>
+               <p> With a focus on crafting clean and responsive websites using HTML and CSS.<br><br>
+ I’m passionate about building user-friendly web interfaces that not only look great but work smoothly across all devices.<br><br>
+
+I enjoy working with people and learning new things, and I’m always open to opportunities that allow me to grow and collaborate — whether it’s freelance work, full-time roles, or internships.<br><br>
+
+Let’s build something great together..
+</p>
+      <a href="" class="btn">Let's Talk</a>
+           </div>
+     </section>
+     
+     <section class="others" id="others">
+         <div class="sub-text-title">
+            <h2>Why <span>Me?</span></h2> 
+         </div>
+         
+         <div class="others-image">
+             <img src="logo.png" alt="">
+             
+             <span class="circle-spin"></span>
+         </div>
+         
+         <div class="others-text">
+             <h3><span>As </span>a Design Technologist & a Web Developer</h3>
+             <p><br>
+ -I bring a unique perspective to my work with a creative vision.<br><br>
+                 
+ -I help people achieve their potential and make their dreams a reality.<br><br>
+                 
+ -I tailor my approach to meet the needs of various individuals.<br><br>
+             </p>
+         </div>
+         
+         <div>
+             <a href="" class="btn">Hire Me</a>
+         </div>
+     </section>
+     
+     
+      <!----------- Footer ----------->
+      
+      <footer class="footer">
+        <div class="attribution">
+<p>Design With<i class='bx bx-heart'></i> Love By Hameenah</p>
+            
+        </div>
+        <div class="move-up">
+         <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>   
+        </div>  
+      </footer>
+      
+      <!-- J5 for toggle menu -->
+      <script>
+          var navMenu = document.getElementById("navMenu");
+          
+          function openMenu(){
+              navMenu.style.right = "0";
+          }
+          
+            function closeMenu(){
+              navMenu.style.right = "-200px";
+          }
+      </script>
+</body>
+</html>
+
+
+   
